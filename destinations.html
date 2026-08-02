@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Trio Venture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="brand">
+          <a href="index.html">Trio Venture</a>
+        </div>
+
+        <div class="nav-menu">
+          <a href="index.html" class="nav-link" data-key="navMain">Main</a>
+          <a href="destinations.html" class="nav-link active" data-key="navDestinations">Destinations</a>
+          <a href="final-project.html" class="nav-link" data-key="navTripPlanner">Trip Planner</a>
+          
+          <div class="auth-buttons">
+            
+           
+            <button class="lang-toggle" id="langBtn">AR</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+        <h1 data-key="destinationsTitle">Explore the most beautiful tourist destinations</h1>
+        
+        <div class="controls-section">
+            <input type="text" id="searchInput" placeholder="Search for a place (like Sharm El Sheikh, Luxor...)...">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all" data-key="filterAll">All</button>
+                <button class="filter-btn" data-filter="beach" data-key="filterBeach">Beach</button>
+                <button class="filter-btn" data-filter="history" data-key="filterHistorical">Historical</button>
+                <button class="filter-btn" data-filter="desert" data-key="filterDesert">Desert</button>
+            </div>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+            
+            <!-- شرم الشيخ -->
+            <a href="city-details.html?city=sharm" style="text-decoration: none; color: inherit; display: block;">
+                <div class="dest-card" data-category="beach">
+                    <div class="card-img">
+                        <img src="images/ff383aeb862a7901eae9330266dcef3b.jpg" alt="Sharm El Sheikh">
+                    </div>
+                    <div class="card-content">
+                        <h3 data-key="sharmTitle">Sharm El Sheikh</h3>
+                        <p data-key="sharmDesc">A paradise for diving and water sports on the Red Sea coast.</p>
+                        <span class="price" data-key="sharmPrice">Cost: 3500 EGP</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- الغردقة -->
+            <a href="city-details.html?city=hurghada" style="text-decoration: none; color: inherit; display: block;">
+                <div class="dest-card" data-category="beach">
+                    <div class="card-img">
+                        <img src="images/9cd14d9b1ee9169835a8ceaa8e729b99.jpg" alt="Hurghada">
+                    </div>
+                    <div class="card-content">
+                        <h3 data-key="hurghadaTitle">Hurghada</h3>
+                        <p data-key="hurghadaDesc">Enchanting sandy beaches and unforgettable sea trips.</p>
+                        <span class="price" data-key="hurghadaPrice">Cost: 3000 EGP</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- الأقصر -->
+            <a href="city-details.html?city=luxor" style="text-decoration: none; color: inherit; display: block;">
+                <div class="dest-card" data-category="history">
+                    <div class="card-img">
+                        <img src="images/c1b842e07fcf6ce302587ed69fc2c656.jpg" alt="Luxor">
+                    </div>
+                    <div class="card-content">
+                        <h3 data-key="luxorTitle">Luxor</h3>
+                        <p data-key="luxorDesc">The world's largest open-air museum featuring great pharaonic monuments.</p>
+                        <span class="price" data-key="luxorPrice">Cost: 2500 EGP</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- أسوان -->
+            <a href="city-details.html?city=aswan" style="text-decoration: none; color: inherit; display: block;">
+                <div class="dest-card" data-category="history">
+                    <div class="card-img">
+                        <img src="images/0394be997f71090ac16eaaa5bfd92a9f.jpg" alt="Aswan">
+                    </div>
+                    <div class="card-content">
+                        <h3 data-key="aswanTitle">Aswan</h3>
+                        <p data-key="aswanDesc">The magic of the Nile, stunning nature, and authentic Nubian history.</p>
+                        <span class="price" data-key="aswanPrice">Cost: 2700 EGP</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- الإسكندرية -->
+            <a href="city-details.html?city=alex" style="text-decoration: none; color: inherit; display: block;">
+                <div class="dest-card" data-category="beach">
+                    <div class="card-img">
+                        <img src="images/091a9548ded7fcd5d2a5e67225efa4a3.jpg" alt="Alexandria">
+                    </div>
+                    <div class="card-content">
+                        <h3 data-key="alexTitle">Alexandria</h3>
+                        <p data-key="alexDesc">The bride of the Mediterranean, rich history and Alexander's landmarks.</p>
+                        <span class="price" data-key="alexPrice">Cost: 2000 EGP</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- سيوة -->
+            <a href="city-details.html?city=siwa" style="text-decoration: none; color: inherit; display: block;">
+                <div class="dest-card" data-category="desert">
+                    <div class="card-img">
+                        <img src="images/03344038931ffc0eb44ed1d305834bfe.jpg" alt="Siwa">
+                    </div>
+                    <div class="card-content">
+                        <h3 data-key="siwaTitle">Siwa</h3>
+                        <p data-key="siwaDesc">An oasis of relaxation, sulfur springs, and desert safaris.</p>
+                        <span class="price" data-key="siwaPrice">Cost: 4000 EGP</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- Sign In Modal -->
+    <div id="loginModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <span class="close-btn" id="closeLogin">&times;</span>
+        <h2 data-key="modalTitle">Sign In</h2>
+        <p>Welcome back! Please enter your details.</p>
+        <input type="email" placeholder="Email Address" data-key-placeholder="emailPlaceholder">
+        <input type="password" placeholder="Password" data-key-placeholder="passPlaceholder">
+        <button class="submit-btn" data-key="btnLogin">Sign In</button>
+        <p class="switch-text">Don't have an account? <a href="#" id="switchToSignup">Create Account (Sign Up)</a></p>
+      </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <span class="close-btn" id="closeSignup">&times;</span>
+        <h2 data-key="modalSignupTitle">Create Account</h2>
+        <p>Join us today to start planning your trips!</p>
+        <input type="text" placeholder="Full Name" data-key-placeholder="namePlaceholder">
+        <input type="email" placeholder="Email Address" data-key-placeholder="emailPlaceholder">
+        <input type="password" placeholder="Password" data-key-placeholder="passPlaceholder">
+        <button class="submit-btn" data-key="btnSignup">Sign Up</button>
+        <p class="switch-text">Already have an account? <a href="#" id="switchToLogin">Sign In</a></p>
+      </div>
+    </div>
+
+
+
+
+    
+
+    <section class="creative-hub-section" style="padding: 50px 20px; text-align: center; background-color: rgba(0,0,0,0.02); margin-top: 50px; border-radius: 20px;">
+  <h2 data-key="hubTitle" style="font-size: 28px; color: #4a3b32; margin-bottom: 15px;">
+  Not sure where to start? Let us help! <span class="rotating-compass">🧭</span>
+</h2>
+  <p data-key="hubDesc" style="color: #2d2929; margin-bottom: 30px;">Try our quick picker tool or browse the most popular places this week.</p>
+  
+  <button id="randomDestBtn" class="random-btn-style" data-key="randomBtnText">
+  <span class="animate-dice">🎲</span> Pick a Random Destination in Egypt!
+</button>
+<div style="margin-top: 40px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+  
+  <!-- البطاقة الأولى (تأتي من اليسار) -->
+  <div id="trendCard1" class="trend-card-left" style="background: white; padding: 15px 25px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 10px; width: 280px;">
+    <span style="font-size: 22px;">🔥</span>
+    <div style="text-align: left;">
+      <h4 data-key="trending1Title" style="margin: 0; font-size: 16px; color: #333;">Sharm El Sheikh</h4>
+      <p data-key="trending1Sub" style="margin: 0; font-size: 12px; color: #888;">Most requested this week</p>
+    </div>
+  </div>
+
+  <!-- البطاقة الثانية (تأتي من اليمين) -->
+  <div id="trendCard2" class="trend-card-right" style="background: white; padding: 15px 25px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 10px; width: 280px;">
+    <span style="font-size: 22px;">⭐</span>
+    <div style="text-align: left;">
+      <h4 data-key="trending2Title" style="margin: 0; font-size: 16px; color: #333;">Luxor</h4>
+      <p data-key="trending2Sub" style="margin: 0; font-size: 12px; color: #888;">Top cultural destination</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+
+
+
+
+<!-- سكشن آراء المسافرين (Feedbacks) ثنائي اللغة -->
+<section class="feedbacks-section">
+  <div class="feedbacks-container">
+    
+    <h2 class="feedbacks-title" data-key="destReviewsTitle">Traveler Stories</h2>
+    <div class="title-underline"></div>
+    <p class="feedbacks-subtitle" data-key="feedbacksSubtitle">Discover what travelers say about their unforgettable journeys across Egypt's top spots.</p>
+
+    <!-- بطاقات الآراء -->
+    <div class="feedbacks-grid">
+      
+      <!-- رأي 1: شرم الشيخ -->
+      <div class="feedback-card">
+        <img src="https://i.pinimg.com/736x/67/31/f1/6731f1bf04946c5ca78f2c9256c7e8aa.jpg" alt="Sharm El Sheikh Beach" class="feedback-img">
+        <div class="feedback-content">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <h3 data-key="fb1Title">Sharm El Sheikh Beach Trips</h3>
+          <p data-key="fb1Desc">"الرحلات الشاطئية في شرم الشيخ كانت أكثر من رائعة! المياه الصافية والشعاب المرجانية هناك ساحرة بمعنى الكلمة."</p>
+          <span class="traveler-name">- Ahmed K.</span>
+        </div>
+      </div>
+
+      <!-- رأي 2: الأقصر -->
+      <div class="feedback-card">
+        <img src="https://i.pinimg.com/736x/26/5c/e7/265ce761d5b85a62e544fcb2f1016f51.jpg" alt="Luxor Monuments" class="feedback-img">
+        <div class="feedback-content">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <h3 data-key="fb2Title">Luxor Historical Wonders</h3>
+          <p data-key="fb2Desc">"تجربة زيارة المعالم التاريخية في الأقصر خطفت قلبي، عظمة التاريخ الفرعوني هناك لا تعوض."</p>
+          <span class="traveler-name">- Sarah M.</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- سكشن الجاليري الإبداعي المحدث (8 صور) -->
+<section class="creative-gallery-section" style="padding: 80px 20px; text-align: center;">
+  <h2 style="font-size: 40px; color: #4a3b32; margin-bottom: 10px;">Travel Memories Gallery ✈️</h2>
+  <p style=" font-size:25px; color: #282626 ; margin-bottom: 60px;">Snapshot moments from our wonderful travelers across Egypt.</p>
+
+  <!-- حاوية الصور (8 عناصر) -->
+  <div class="creative-gallery-container">
+    
+    <!-- مجموعة 1: تنزل من فوق (أول 4 صور) -->
+    <div class="creative-gallery-item slide-from-top">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/736x/7e/13/ac/7e13ac18eb44931fb4af7cdec8d81fe4.jpg" alt="Sharm El Sheikh" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="creative-gallery-item slide-from-top">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/736x/bf/db/86/bfdb862275ddd7a2ac8f6cfb631650f8.jpg" alt="Hurghada" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="creative-gallery-item slide-from-top">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/736x/33/47/60/3347607d3251f91a0928049cf50c1669.jpg" alt="Luxor" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="creative-gallery-item slide-from-top">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/1200x/c9/5d/79/c95d7991351d95bcda49243150e8e1da.jpg" alt="Aswan" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- مجموعة 2: تطلع من تحت (آخر 4 صور) -->
+    <div class="creative-gallery-item slide-from-bottom">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/736x/cc/34/f0/cc34f00593f7c813a06aa43f0c4a6401.jpg" alt="Cairo" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="creative-gallery-item slide-from-bottom">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/1200x/fe/db/a5/fedba5a7c19dec9e1f0dd4b89b38da98.jpg" alt="Alexandria" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="creative-gallery-item slide-from-bottom">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/736x/5f/ef/82/5fef82951e1f562b837114b1e4633fed.jpg" alt="Dahab" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="creative-gallery-item slide-from-bottom">
+      <div class="photo-wrapper">
+        <img src="https://i.pinimg.com/736x/cd/30/f7/cd30f77237ece2e4d0e90562acaa3914.jpg" alt="Fayoum" class="gallery-photo">
+        <div class="string-and-plane">
+          <span class="string"></span>
+          <span class="plane-icon">✈️</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- سكشن مميزاتي السياحي (مستوحى من التصميم) -->
+<section class="why-choose-section">
+  <div class="why-choose-container">
+    
+    <!-- الجانب الأيسر: الصور المتداخلة -->
+    <div class="why-images-side">
+      <div class="img-box-large">
+        <img src="https://i.pinimg.com/vwebp/1200x/5a/5c/6f/5a5c6f66177e18233a5f6349fd72901a.webp" alt="Travel Adventure" class="feature-main-img">
+      </div>
+      <div class="img-box-small">
+        <img src="https://i.pinimg.com/736x/e1/a9/56/e1a9561ddc1095999cde34b84d27dc64.jpg" alt="Egyptian Monuments" class="feature-sub-img">
+      </div>
+    </div>
+
+    <!-- الجانب الأيمن: النصوص والمميزات -->
+    <div class="why-text-side">
+      <span class="section-tag" data-key="whyTag">Why Choose Trio Venture</span>
+      <h2 class="why-title" data-key="whyTitle">Your Gateway to Unforgettable Egyptian Adventures</h2>
+      <p class="why-desc" data-key="whyDesc">
+        نحن نضع بين يديك أجمل الوجهات السياحية في مصر بتخطيط ذكي يضمن لك رحلة مريحة وممتعة، تجمع بين سحر الطبيعة وعراقة التاريخ.
+      </p>
+
+      <!-- قائمة المميزات بعلامات الصح -->
+      <ul class="why-features-list">
+        <li>
+          <span class="check-icon">✓</span> <span data-key="featItem1">Handcrafted Egyptian Itineraries</span>
+        </li>
+        <li>
+          <span class="check-icon">✓</span> <span data-key="featItem2">Trusted Local Destinations & Hidden Gems</span>
+        </li>
+        <li>
+          <span class="check-icon">✓</span> <span data-key="featItem3">Seamless and Fast Trip Planning</span>
+        </li>
+      </ul>
+
+      <!-- الزرار -->
+      <a href="trip-planner.html" class="why-explore-btn" data-key="whyBtn">Start Your Journey</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- سكشن شكر العملاء (Client Appreciation Section) -->
+<section class="thank-you-section">
+  <div class="thank-you-container">
+    
+    <span class="thank-you-badge" data-key="thankBadge">Our Greatest Blessing</span>
+    <h2 class="thank-you-title" data-key="thankTitle">Thank You for Trusting Trio Venture</h2>
+    <p class="thank-you-desc" data-key="thankDesc">
+      رحلتنا ما كانت لتكون مميزة بدون ثقتكم الغالية واختياركم لنا لنكون رفقاءكم في استكشاف أجمل خبايا مصر. سعادتكم هي نجاحنا الأول، ونعدكم دائماً برحلات لا تُنسى.
+    </p>
+
+    <!-- بطاقة رسالة شكر مميزة -->
+    <div class="thank-card">
+      <span class="heart-icon">❤️</span>
+      <h3 data-key="thankCardTitle">To Every Traveler With Us</h3>
+      <p data-key="thankCardDesc">"شكراً لأنكم جعلتم من كل مغامرة قصة نجاح نعتز بها. أنتم لستم مجرد مسافرين، بل أنتم عائلة Trio Venture."</p>
+      <span class="founder-sign" data-key="thankSign">- Trio Venture Team</span>
+    </div>
+
+  </div>
+</section>
+
+
+
+<footer class="footer-section">
+  <div class="footer-container">
+    <h3>GET IN TOUCH</h3>
+    
+    <div class="contact-info">
+      <p><i class="fas fa-envelope"></i> info@trioventure.com</p>
+      <p><i class="fas fa-phone"></i> +20 123 456 7890</p>
+    </div>
+
+    <p class="social-text">Find us on social media.</p>
+    
+    <div class="social-icons">
+      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">&copy; 2026 Trio Venture. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+  <!-- 1. Sign In Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 data-key="modalTitle">Sign In</h2>
+      <p class="modal-subtext">Welcome back! Please enter your details.</p>
+
+      <form class="auth-form" onsubmit="event.preventDefault();">
+        <input type="email" data-key-placeholder="emailPlaceholder" placeholder="Email Address" required>
+        <input type="password" data-key-placeholder="passPlaceholder" placeholder="Password" required>
+        <button type="submit" class="btn-primary" data-key="btnLogin">Sign In</button>
+      </form>
+
+      <div class="switch-auth">
+        <span>Don't have an account?</span>
+        <a href="#" id="switchToSignup">Create Account (Sign Up)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sign Up Modal -->
+  <div class="modal" id="signupModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 data-key="modalSignupTitle">Create Account</h2>
+      <p class="modal-subtext">Join us today to start planning your trips!</p>
+
+      <form class="auth-form" onsubmit="event.preventDefault();">
+        <input type="text" data-key-placeholder="namePlaceholder" placeholder="Full Name" required>
+        <input type="email" data-key-placeholder="emailPlaceholder" placeholder="Email Address" required>
+        <input type="password" data-key-placeholder="passPlaceholder" placeholder="Create Password" required>
+        <button type="submit" class="btn-primary" data-key="btnSignup">Sign Up</button>
+      </form>
+
+      <div class="switch-auth">
+        <span>Already have an account?</span>
+        <a href="#" id="switchToLogin">Sign In</a>
+      </div>
+    </div>
+  </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

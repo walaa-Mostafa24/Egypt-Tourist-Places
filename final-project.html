@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخطط الرحلة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="final-project.css">
+</head>
+<body>
+
+
+
+<!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      
+      <!-- Brand Name -->
+      <div class="brand">
+        <a href="index.html">Trio Venture</a>
+      </div>
+
+      <!-- Nav Links & Auth Buttons -->
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link " data-key="navMain">Main</a>
+        <a href="destinations.html" class="nav-link" data-key="navDestinations">Destinations</a>
+        <a href="final-project.html" class="nav-link active" data-key="navTripPlanner">Trip Planner</a>
+        
+        <!-- Auth & Lang Buttons -->
+        
+
+    </div>
+  </nav>
+
+
+
+
+
+
+    <div class="container">
+        <div class="header">
+            <div class="user" style="color: #8e694f;">مخطط الرحلة</div>
+            <div class="time" style="color: #8e694f;">خطط رحلتك خطوة بخطوة</div>
+        </div>
+        <!-- حطة التكلفة -->
+<div style="
+    background: #f5f0eb;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px 0;
+    border-right: 4px solid #8e694f;
+">
+    <h4 style="color: #3b332e; margin-bottom: 10px;">💰 حساب التكلفة</h4>
+    
+    <div style="display: flex; gap: 10px;">
+        <div style="flex: 1;">
+            <label style="color: #8e694f; font-size: 12px;">سعر الليلة (ج.م)</label>
+            <input type="number" id="nightPrice" value="500" min="0" step="50" style="width: 100%; padding: 8px; border-radius: 8px; border: 2px solid #d0c5bc;">
+        </div>
+        <div style="flex: 1;">
+            <label style="color: #8e694f; font-size: 12px;">عدد الليالي</label>
+            <input type="number" id="nightsCount" value="2" min="0" style="width: 100%; padding: 8px; border-radius: 8px; border: 2px solid #d0c5bc;">
+        </div>
+    </div>
+    
+    <div id="costSummary" style="
+        background: white;
+        padding: 12px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-size: 14px;
+    ">
+        <div style="display: flex; justify-content: space-between; padding: 4px 0;">
+            <span style="color: #888;">تكلفة الإقامة:</span>
+            <span id="accommodationCost" style="color: #3b332e; font-weight: bold;">0 ج.م</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; padding: 4px 0;">
+            <span style="color: #888;">تكلفة الأنشطة:</span>
+            <span id="activitiesCost" style="color: #3b332e; font-weight: bold;">0 ج.م</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; padding: 4px 0; border-top: 2px solid #8e694f; margin-top: 4px; padding-top: 8px;">
+            <span style="color: #8e694f; font-weight: bold;">الإجمالي:</span>
+            <span id="totalCost" style="color: #8e694f; font-weight: bold; font-size: 18px;">0 ج.م</span>
+        </div>
+    </div>
+</div>
+
+        <div class="title" style="color: #8e694f;">استكشف أجمل الوجهات</div>
+
+        <div class="info">
+            <div class="info-item">
+                <div class="label" style="color: #8e694f;">الوجهة</div>
+                <div class="value" id="destDisplay">سيوة</div>
+            </div>
+            <div class="info-item">
+                <div class="label" style="color: #8e694f;">الأيام</div>
+                <div class="value" id="daysDisplay">3</div>
+            </div>
+            <div class="info-item">
+                <div class="label" style="color: #8e694f;">الأنشطة</div>
+                <div class="value" id="actsDisplay">3</div>
+            </div>
+        </div>
+
+        <div class="numbers">
+            <span style="color: #8e694f;">التاريخ</span>
+            <span id="startDisplay" style="color: #8e694f;">بداية</span>
+            <span id="endDisplay" style="color: #8e694f;">نهاية</span>
+        </div>
+
+        <div class="section active" id="step1">
+            <select id="destination" onchange="changeDest()">
+                <option value="سيوة" style="color: #8e694f;">سيوة</option>
+                <option value="الإسكندرية" style="color: #8e694f;">الإسكندرية</option>
+                <option value="أسوان" style="color: #8e694f;">أسوان</option>
+                <option value="الأقصر" style="color: #8e694f;">الأقصر</option>
+                <option value="الغردقة" style="color: #8e694f;">الغردقة</option>
+                <option value="شرم الشيخ" style="color: #8e694f;">شرم الشيخ</option>
+            </select>
+            <img id="destImage" src="images/SIWA.jpg" alt="سيوة">
+            
+            <label style="color: #8e694f;">تاريخ البداية</label>
+            <input type="date" id="startDate" onchange="calculateDays()">
+            
+            <label style="color: #8e694f;">تاريخ النهاية</label>
+            <input type="date" id="endDate" onchange="calculateDays()">
+            
+            <label style="color: #8e694f;">عدد الأيام</label>
+            <input type="number" id="daysCount" value="3" min="1" max="10" onchange="updateDays()">
+            
+            <button onclick="nextStep()" >التالي</button>
+        </div>
+
+        <div class="section" id="step2">
+            <div id="activities"></div>
+            <button onclick="nextStep()">التالي</button>
+        </div>
+
+        <div class="section" id="step3">
+            <div id="summary"></div>
+        </div>
+    </div>
+
+    <script src="final-project.js"></script>
+</body>
+</html>

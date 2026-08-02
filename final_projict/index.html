@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- مكتبة AOS للأنيميشن مع الـ Scroll -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="home-style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      
+      <!-- Brand Name -->
+      <div class="brand">
+        <a href="index.html">Trio Venture</a>
+      </div>
+
+      <!-- Nav Links & Auth Buttons -->
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link active" data-key="navMain">Main</a>
+        <a href="destinations.html" class="nav-link" data-key="navDestinations">Destinations</a>
+        <a href="trip-planner.html" class="nav-link" data-key="navTripPlanner">Trip Planner</a>
+        
+        <!-- Auth & Lang Buttons -->
+        <div class="auth-buttons">
+          <button class="btn-secondary" id="loginBtn" data-key="btnLogin">Sign In</button>
+          <button class="btn-primary" id="signupBtn" data-key="btnSignup">Sign Up</button>
+          <button class="lang-toggle" id="langBtn">AR</button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Hero Section (Full Width Slider) -->
+  <header class="hero-section">
+    <div class="slider-container">
+
+      <!-- Corporate Circular Badge Logo -->
+      <div class="hero-badge-logo">
+        <svg class="badge-ring-text" viewBox="0 0 100 100">
+          <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none"/>
+          <text>
+            <textPath href="#circlePath" startOffset="0%">
+              TRIO VENTURE • TRAVEL PLANNER •
+            </textPath>
+          </text>
+        </svg>
+        <div class="badge-center-icon">
+          <i class="fa-solid fa-compass"></i>
+        </div>
+      </div>
+
+      <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1539650116574-8efeb43e2750?q=80&w=1000" alt="Luxor Pyramids">
+        <div class="slide-caption">Luxor & Aswan - Ancient Heritage</div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000" alt="Sharm El Sheikh">
+        <div class="slide-caption">Sharm El Sheikh - Crystal Beaches</div>
+      </div>
+      <div class="slide">
+        <img src="https://i.pinimg.com/736x/9a/b6/c0/9ab6c06c6cd28ab9fcbc6d2a62cf0f44.jpg" alt="Siwa Oasis">
+        <div class="slide-caption">Siwa Oasis - Desert Safari</div>
+      </div>
+
+      <!-- Overlay Content -->
+      <div class="hero-content">
+       <h1 data-key="heroTitle">Plan Your <br>Unforgettable Journey</h1>
+        
+      </div>
+
+      <!-- Slider Controls -->
+      <button class="prev-btn" id="prevBtn">&#10094;</button>
+      <button class="next-btn" id="nextBtn">&#10095;</button>
+    </div>
+  </header>
+
+  
+  <!-- Portfolio Section -->
+<section class="portfolio-section">
+    <div class="section-title">
+        <h2 data-key="portfolioTitle">Portfolio</h2>
+       <p data-key="portfolioDesc">A glimpse into our unforgettable travel experiences</p>
+    </div>
+    
+    <div class="portfolio-grid">
+        <!-- Card 1 -->
+        <div class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=600&auto=format&fit=crop" alt="Camping">
+            <div class="portfolio-overlay">
+                <h3 data-key="card1Title">Campfire Nights</h3>
+                <p data-key="card1Title">Experience the magic of camping under the stars in Egypt's finest deserts.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="portfolio-card">
+            <img src="https://i.pinimg.com/vwebp/1200x/49/86/c5/4986c5c252739f7d5d843dcc1ae7f626.webp" alt="Siwa Oasis">
+            <div class="portfolio-overlay">
+                <h3 data-key="card2Title">Siwa Oasis</h3>
+                <p data-key="card2Title">Feel the extreme beauty of salt lakes and golden dunes.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="portfolio-card">
+            <img src="https://i.pinimg.com/736x/2b/12/bc/2b12bcc8696474cf7049d9b41a4515b8.jpg" alt="Aswan Nile">
+            <div class="portfolio-overlay">
+                <h3 data-key="card3Title">Nile Cruises</h3>
+                <p data-key="card3Title">Sail through history with our exclusive trips in Aswan and Luxor.</p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="portfolio-card">
+            <img src="https://i.pinimg.com/vwebp/736x/2b/63/32/2b6332a687c41229caba097c72f13bcb.webp" alt="Desert Safari">
+            <div class="portfolio-overlay">
+                <h3 data-key="card4Title">Desert Safari</h3>
+                <p data-key="card4Title">Thrilling adventures and sand dune bashing with safety first.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+<!-- What We Do Section -->
+<section class="what-we-do-section">
+  <div class="container">
+    <h2 data-key="whatWeDoTitle">What we do</h2>
+    <div class="line"></div>
+    <p class="section-desc" data-key="whatWeDoDesc">
+      We craft unforgettable travel experiences, turning your dream destinations into reality. From thrilling adventures to peaceful escapes, we guide you every step of the way to explore the world's hidden gems.
+    </p>
+
+    <div class="stats-grid">
+      <!-- Item 1 (جاي من اليمين) -->
+      <div class="stat-item" data-aos="fade-right">
+        <div class="stat-icon">🌍</div>
+        <h3 data-key="stat1Num">100+</h3>
+        <p data-key="stat1Text">Destinations</p>
+      </div>
+
+      <!-- Item 2 (جاي من اليمين) -->
+      <div class="stat-item" data-aos="fade-right">
+        <div class="stat-icon">🛡️</div>
+        <h3 data-key="stat2Num">100%</h3>
+        <p data-key="stat2Text">Safe Trips</p>
+      </div>
+
+      <!-- Item 3 (جاي من الشمال) -->
+      <div class="stat-item" data-aos="fade-left">
+        <div class="stat-icon">⭐</div>
+        <h3 data-key="stat3Num">VIP</h3>
+        <p data-key="stat3Text">Traveler Care</p>
+      </div>
+
+      <!-- Item 4 (جاي من الشمال) -->
+      <div class="stat-item" data-aos="fade-left">
+        <div class="stat-icon">🕒</div>
+        <h3 data-key="stat4Num">24/7</h3>
+        <p data-key="stat4Text">Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Feedbacks Section -->
+<section class="feedbacks-section">
+  <div class="container">
+    <h2 data-key="feedbacksTitle">Feedbacks</h2>
+    <div class="line"></div>
+    
+    <p class="feedbacks-desc" data-key="feedbacksDesc">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+
+    <div class="feedbacks-grid">
+      <!-- Item 1 -->
+      <div class="feedback-item large-item">
+        <img src="https://i.pinimg.com/736x/90/b0/57/90b0571f63935e0c10278b71026eb6ea.jpg" alt="Person with bike">
+        <div class="overlay-text">
+          <p data-key="fb1Name">Dakota Kembell from the USA</p>
+          <p data-key="fb1Desc">about holidays near the river</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="feedback-item small-item">
+        <img src="https://i.pinimg.com/736x/ff/a8/bc/ffa8bcf58cc931142abefa6a14c7a3cf.jpg" alt="Person taking photo">
+        <div class="overlay-text">
+          <p data-key="fb2Name">Lauren Flank from France</p>
+          <p data-key="fb2Desc">about weekends in canyon</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="feedback-item small-item">
+        <img src="https://i.pinimg.com/736x/e0/22/37/e022375af81e1df891dc5303fb2404d5.jpg" alt="Person on cliff">
+        <div class="overlay-text">
+          <p data-key="fb3Name">David Jonson from Austria</p>
+          <p data-key="fb3Desc">about vacations in mountains</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer-section">
+  <div class="footer-container">
+    <h3>GET IN TOUCH</h3>
+    
+    <div class="contact-info">
+      <p><i class="fas fa-envelope"></i> info@trioventure.com</p>
+      <p><i class="fas fa-phone"></i> +20 123 456 7890</p>
+    </div>
+
+    <p class="social-text">Find us on social media.</p>
+    
+    <div class="social-icons">
+      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">&copy; 2026 Trio Venture. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+  <!-- 1. Sign In Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 data-key="modalTitle">Sign In</h2>
+      <p class="modal-subtext">Welcome back! Please enter your details.</p>
+
+      <form class="auth-form" onsubmit="event.preventDefault();">
+        <input type="email" data-key-placeholder="emailPlaceholder" placeholder="Email Address" required>
+        <input type="password" data-key-placeholder="passPlaceholder" placeholder="Password" required>
+        <button type="submit" class="btn-primary" data-key="btnLogin">Sign In</button>
+      </form>
+
+      <div class="switch-auth">
+        <span>Don't have an account?</span>
+        <a href="#" id="switchToSignup">Create Account (Sign Up)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sign Up Modal -->
+  <div class="modal" id="signupModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 data-key="modalSignupTitle">Create Account</h2>
+      <p class="modal-subtext">Join us today to start planning your trips!</p>
+
+      <form class="auth-form" onsubmit="event.preventDefault();">
+        <input type="text" data-key-placeholder="namePlaceholder" placeholder="Full Name" required>
+        <input type="email" data-key-placeholder="emailPlaceholder" placeholder="Email Address" required>
+        <input type="password" data-key-placeholder="passPlaceholder" placeholder="Create Password" required>
+        <button type="submit" class="btn-primary" data-key="btnSignup">Sign Up</button>
+      </form>
+
+      <div class="switch-auth">
+        <span>Already have an account?</span>
+        <a href="#" id="switchToLogin">Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="home-script.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  
+</body>
+</html>
